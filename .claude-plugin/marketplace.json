@@ -1,0 +1,14 @@
+{
+  "name": "real-gtm-skills",
+  "owner": { "name": "Ybrah" },
+  "description": "GTM skills for real GTM engineers, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "real-gtm-skills",
+      "source": "./",
+      "description": "Set up a GTM workspace as plain files and grow its ICP, plays, research and Tables from Claude Code.",
+      "category": "productivity",
+      "keywords": ["gtm", "sales", "icp", "prospecting"]
+    }
+  ]
+}

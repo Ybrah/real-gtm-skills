@@ -1,0 +1,8 @@
+# GTM sources: recordings and large files stay out of git (pages can still cite them).
+sources/**/*.mp3
+sources/**/*.mp4
+sources/**/*.m4a
+sources/**/*.wav
+sources/**/*.mov
+sources/**/*.webm
+sources/**/*.zip

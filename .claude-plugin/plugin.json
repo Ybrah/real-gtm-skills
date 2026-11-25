@@ -1,0 +1,20 @@
+{
+  "name": "real-gtm-skills",
+  "version": "0.1.0",
+  "description": "GTM skills for real GTM engineers: set up a go-to-market workspace as plain files, then grow its ICP, plays, research and Tables from Claude Code.",
+  "author": {
+    "name": "Ybrah",
+    "url": "https://github.com/Ybrah"
+  },
+  "repository": "https://github.com/Ybrah/real-gtm-skills",
+  "keywords": [
+    "gtm",
+    "sales",
+    "icp",
+    "prospecting",
+    "skills"
+  ],
+  "skills": [
+    "./skills/gtm/setup-gtm"
+  ]
+}
